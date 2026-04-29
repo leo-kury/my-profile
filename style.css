@@ -1,0 +1,250 @@
+/* ============================================
+   LÉO KURY — PROFILE
+   Palette: Deep navy, ivory, antique gold
+   Fonts: Playfair Display (headers), Cormorant Garamond (accent), Lato (body)
+   ============================================ */
+
+/* GLOBAL */
+body {
+  background-color: #0B1221;
+  color: #D6D2C4;
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.8;
+  margin: 0;
+  padding: 0;
+}
+
+/* CONTAINER */
+.container {
+  width: 620px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* CARDS */
+.card {
+  background: #111B2E;
+  padding: 50px 40px;
+  margin: 24px 0;
+  border-radius: 2px;
+  border: 1px solid rgba(183, 155, 89, 0.15);
+  text-align: center;
+  transition: border-color 0.4s ease;
+}
+.card:hover {
+  border-color: rgba(183, 155, 89, 0.35);
+}
+
+/* HERO CARD — SPECIAL */
+#hero {
+  padding: 60px 40px;
+  border: 1px solid rgba(183, 155, 89, 0.25);
+}
+
+/* DIVIDER — thin gold line */
+.divider {
+  width: 40px;
+  height: 1px;
+  background-color: #B79B59;
+  margin: 16px auto 24px auto;
+}
+
+/* HEADERS */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  color: #F0EDE5;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 0;
+}
+
+.gold {
+  color: #B79B59;
+}
+
+.greeting {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #B79B59;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+/* PARAGRAPHS */
+p {
+  color: #A8A299;
+  font-size: 15px;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 300;
+  font-style: italic;
+  color: #C5BFB3;
+  line-height: 1.7;
+}
+
+/* IMAGE */
+.img-circle {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 28px 0;
+  border: 3px solid #B79B59;
+  box-shadow: 0 0 30px rgba(183, 155, 89, 0.15);
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 36px;
+  background-color: transparent;
+  color: #B79B59;
+  border: 1px solid #B79B59;
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 0;
+  transition: all 0.4s ease;
+}
+.btn:hover {
+  background-color: #B79B59;
+  color: #0B1221;
+}
+
+/* LINKS */
+a {
+  color: #B79B59;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: #F0EDE5;
+}
+
+/* SOCIAL LINKS */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin: 20px 0 24px 0;
+}
+.list-inline li {
+  display: inline-block;
+  margin: 0 14px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(183, 155, 89, 0.3);
+  border-radius: 50%;
+  font-size: 18px;
+  color: #B79B59;
+  transition: all 0.4s ease;
+}
+.social-link:hover {
+  background-color: #B79B59;
+  color: #0B1221;
+  border-color: #B79B59;
+}
+
+/* FOOTER NOTE */
+.footer-note {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #5A564E;
+  margin-top: 16px;
+}
+
+/* ============================================
+   RESPONSIVE — from least to most specific
+   ============================================ */
+
+@media (max-width: 960px) {
+  .container {
+    width: 620px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 90%;
+    margin: 40px auto;
+  }
+  .card {
+    padding: 40px 30px;
+  }
+  #hero {
+    padding: 50px 30px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 92%;
+    margin: 24px auto;
+  }
+  .card {
+    padding: 32px 20px;
+    margin: 16px 0;
+  }
+  #hero {
+    padding: 40px 20px;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  p {
+    font-size: 14px;
+  }
+  .tagline {
+    font-size: 16px;
+  }
+  .img-circle {
+    width: 100px;
+    height: 100px;
+  }
+  .btn {
+    padding: 12px 28px;
+    font-size: 11px;
+  }
+  .social-link {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+}
